@@ -1,0 +1,4 @@
+[35mDEBUG   [0m asyncio:proactor_events.py:634 Using proactor: IocpProactor
+[32mINFO    [0m framework.ui.browser.browser:browser.py:53 Open URL: 'https://userinyerface.com/game.html'
+[35mDEBUG   [0m framework.ui.browser.browser:browser.py:92 Waiting for 825ms
+[35mDEBUG   [0m framework.ui.elements.base_element:base_element.py:100 Get inner text from element: ElementType.LABEL 'Timer label' (by Locator: 'div.timer--white')

@@ -1,0 +1,7 @@
+[35mDEBUG   [0m asyncio:proactor_events.py:634 Using proactor: IocpProactor
+[32mINFO    [0m framework.ui.browser.browser:browser.py:53 Open URL: 'https://userinyerface.com/game.html'
+[35mDEBUG   [0m framework.ui.pages.base_page:base_page.py:58 Waiting for page 'Cookies Form' to load
+[35mDEBUG   [0m framework.ui.elements.helpers.element_state:element_state.py:92 Waiting for element 'Cookies form unique element' to be 'visible' (timeout: 30000 ms)
+[35mDEBUG   [0m framework.ui.pages.base_page:base_page.py:61 Page 'Cookies Form' loaded
+[35mDEBUG   [0m framework.ui.elements.helpers.element_state:element_state.py:25 Check if element 'Cookies form unique element' is displayed
+[35mDEBUG   [0m framework.ui.decorators.decorators:decorators.py:23 Action: Click on ElementType.BUTTON 'Accept cookies button' (by Locator: '<Locator frame=<Frame name= url='https://userinyerface.com/game.html'> selector='internal:role=button[name="Not really,no"s]'>')
