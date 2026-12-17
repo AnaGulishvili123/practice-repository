@@ -1,0 +1,6 @@
+{
+  "download_file_name": "test.txt",
+  "download_dir": "downloads",
+  "file_for_upload": "avatar.png",
+  "source_dir": "tests/resources"
+}

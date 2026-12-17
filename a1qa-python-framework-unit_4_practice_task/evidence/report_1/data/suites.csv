@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that a password meeting the password policy allows the user to proceed to the second registration card.","10948","Registration - Card 1 Password Policy Compliance","tests","2026-12-14","failed","2026-12-14","TestCardOneCredentials","test_card_one_credentials","",""
+"Verify that the cookies banner disappears when the user clicks the 'Not really, no' button.","12665","Cookies Consent - Dismiss Cookies Banner","tests","2026-12-14","broken","2026-12-14","TestCookiesPolicy","test_cookies_policy","",""
+"Verify that the session timer displays 00:00:00 during the first second after opening the game page.","1519","Game Session - Timer Start and Increment","tests","2026-12-14","failed","2026-12-14","TestSessionTimer","test_session_timer","",""
+"Verify that each supported email domain extension allows the user to proceed to the second registration card.","3728","Registration - Card 1 Email Domain Extensions","tests","2026-12-14","passed","2026-12-14","TestCardOneCredentials","test_card_one_credentials","",""

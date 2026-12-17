@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.log
+logs/
+reports/
+.pytest_cache/
+*.coverage
+htmlcov/
+.idea/
+.vscode/
+/shelf/
+/workspace.xml
+.env
+downloads/
+*.png
+# Test resources are part of the repo and must not be swept up by the *.png rule above
+!tests/resources/*.png
+allure-results/
+allure-report/
